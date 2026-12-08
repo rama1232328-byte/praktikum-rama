@@ -4,7 +4,9 @@ plugins {
 
 android {
     namespace = "com.praktikum.consumingwebservices"
-    compileSdk = 35
+    compileSdk {
+        version = release(37)
+    }
 
     defaultConfig {
         applicationId = "com.praktikum.consumingwebservices"
