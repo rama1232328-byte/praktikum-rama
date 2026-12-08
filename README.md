@@ -3,7 +3,7 @@
 Aplikasi Android Java untuk praktikum Pertemuan 10. Aplikasi meminta endpoint JSON array melalui Volley dan menampilkan `employee_id` serta `employee_name`.
 
 ## Teknologi
-- Android Gradle Plugin 8.9.2
+- Android Gradle Plugin 9.4.1
 - Java
 - Volley 1.2.1
 - Min SDK 23
